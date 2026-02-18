@@ -19,6 +19,18 @@
                             <PropertyValue Property="Label" String="{@i18n>repairOrderNumber}"/>
                         </Record>
                         <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ServiceDocumentItem"/>
+                            <PropertyValue Property="Label" String="{@i18n>serviceDocumentItem}"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ConfirmationID"/>
+                            <PropertyValue Property="Label" String="{@i18n>confirmationid}D"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ConfirmationItemID"/>
+                            <PropertyValue Property="Label" String="{@i18n>confirmationItemId}"/>
+                        </Record>
+                        <Record Type="UI.DataField">
                             <PropertyValue Property="Value" Path="AnalysisCauseCodeDescription"/>
                             <PropertyValue Property="Label" String="{@i18n>analysisCode}"/>
                         </Record>
@@ -47,20 +59,40 @@
                             <PropertyValue Property="Label" String="{@i18n>itemCatagory}"/>
                         </Record>
                         <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="STATION01HOURS"/>
+                            <PropertyValue Property="Label" String="{@i18n>station01Hours}"/>
+                        </Record>
+                        <Record Type="UI.DataField">
                             <PropertyValue Property="Value" Path="LABORCOSTSTN01"/>
                             <PropertyValue Property="Label" String="{@i18n>labor01Cost}"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="STATION02HOURS"/>
+                            <PropertyValue Property="Label" String="{@i18n>station02Hours}"/>
                         </Record>
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Value" Path="LABORCOSTSTN02"/>
                             <PropertyValue Property="Label" String="{@i18n>labor02Cost}"/>
                         </Record>
                         <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="STATION03HOURS"/>
+                            <PropertyValue Property="Label" String="{@i18n>station03Hours}"/>
+                        </Record>
+                        <Record Type="UI.DataField">
                             <PropertyValue Property="Value" Path="LABORCOSTSTN03"/>
                             <PropertyValue Property="Label" String="{@i18n>labor03Cost}"/>
                         </Record>
                         <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="STATION04HOURS"/>
+                            <PropertyValue Property="Label" String="{@i18n>station04Hours}"/>
+                        </Record>
+                        <Record Type="UI.DataField">
                             <PropertyValue Property="Value" Path="LABORCOSTSTN04"/>
                             <PropertyValue Property="Label" String="{@i18n>labor04Cost}"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="STATION05HOURS"/>
+                            <PropertyValue Property="Label" String="{@i18n>station05Hours}"/>
                         </Record>
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Value" Path="LABORCOSTSTN05"/>
@@ -93,26 +125,6 @@
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Value" Path="YY1_StartingRevision_SRH"/>
                             <PropertyValue Property="Label" String="{@i18n>startingRevision}"/>
-                        </Record>
-                        <Record Type="UI.DataField">
-                            <PropertyValue Property="Value" Path="STATION01HOURS"/>
-                            <PropertyValue Property="Label" String="{@i18n>station01Hours}"/>
-                        </Record>
-                        <Record Type="UI.DataField">
-                            <PropertyValue Property="Value" Path="STATION02HOURS"/>
-                            <PropertyValue Property="Label" String="{@i18n>station02Hours}"/>
-                        </Record>
-                        <Record Type="UI.DataField">
-                            <PropertyValue Property="Value" Path="STATION03HOURS"/>
-                            <PropertyValue Property="Label" String="{@i18n>station03Hours}"/>
-                        </Record>
-                        <Record Type="UI.DataField">
-                            <PropertyValue Property="Value" Path="STATION04HOURS"/>
-                            <PropertyValue Property="Label" String="{@i18n>station04Hours}"/>
-                        </Record>
-                        <Record Type="UI.DataField">
-                            <PropertyValue Property="Value" Path="STATION05HOURS"/>
-                            <PropertyValue Property="Label" String="{@i18n>station05Hours}"/>
                         </Record>
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Value" Path="ServiceDocumentStatus"/>
